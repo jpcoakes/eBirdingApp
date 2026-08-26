@@ -1,0 +1,70 @@
+{
+  "type" : "sfdc_cms__view",
+  "title" : "Experience",
+  "contentBody" : {
+    "component" : {
+      "children" : [ {
+        "children" : [ {
+          "attributes" : {
+            "backgroundImageConfig" : "",
+            "backgroundImageOverlay" : "rgba(0,0,0,0)",
+            "componentSpacerSize" : "",
+            "layoutDirectionDesktop" : "row",
+            "layoutDirectionMobile" : "column",
+            "layoutDirectionTablet" : "column",
+            "maxContentWidth" : "",
+            "sectionColumnGutterWidth" : "",
+            "sectionConfig" : "{\"UUID\":\"99ab5efe-d7d7-4229-86da-4fb9a1d2ab90\",\"columns\":[{\"UUID\":\"8be33c00-b717-4243-8aa4-5d56d1d73251\",\"columnName\":\"Column 1\",\"columnKey\":\"col1\",\"columnWidth\":\"12\",\"seedComponents\":[]}]}",
+            "sectionMinHeight" : "",
+            "sectionVerticalAlign" : "flex-start"
+          },
+          "children" : [ {
+            "children" : [ {
+              "attributes" : {
+                "imageInfos" : "",
+                "richTextValue" : "<p><strong style=\"font-size: 18px;\">Steampunk - Salesforce Application Developer</strong></p><p><strong>November 2024 - Present</strong></p><p><span style=\"background-color: transparent;\">Salesforce Developer with a focus on custom LWC development.</span></p><ul><li><span style=\"background-color: transparent; color: rgb(0, 0, 0);\">Provided user story point estimations based on solution complexity</span></li><li><span style=\"background-color: transparent; color: rgb(0, 0, 0);\">Conducted testing, debugging, and code reviews to ensure high quality and best practices</span></li><li><span style=\"background-color: transparent; color: rgb(0, 0, 0);\">Created Flows to complete business logic in accordance with requirements</span></li><li><span style=\"background-color: transparent; color: rgb(0, 0, 0);\">Utilized Apex Triggers and helper Classes to complete business logic in accordance with requirements</span></li><li><span style=\"background-color: transparent; color: rgb(0, 0, 0);\">Created Lightning Web Components to meet business requirements and look as much like&nbsp;standard Salesforce components as possible</span></li><li><span style=\"color: rgb(0, 0, 0);\">Assisted in release cycles, managing deployments and updates </span></li></ul><p><span style=\"background-color: transparent; color: rgb(0, 0, 0);\">﻿</span><span style=\"background-color: transparent; color: rgb(0, 0, 0); font-size: 12px;\">﻿</span></p><p><strong style=\"font-size: 18px;\">Booz Allen Hamilton - Salesforce Developer</strong></p><p><strong>May 2022 - November 2024</strong></p><p>Salesforce Developer with a focus on programmatic development creating Lightning Web Components and Apex classes to display external data and Salesforce data.</p><ul><li><span style=\"color: rgb(0, 0, 0); background-color: transparent;\">Wrote Apex Controllers to provide data to Lightning Web Components from both internal database and external data sources</span></li><li><span style=\"color: rgb(0, 0, 0); background-color: transparent;\">Wrote unit, functional, and integration tests for Apex Controllers</span></li><li><span style=\"color: rgb(0, 0, 0); background-color: transparent;\">Collaborated with stakeholders to gather and analyze requirements, providing technical recommendations and solutions</span></li><li><span style=\"color: rgb(0, 0, 0); background-color: transparent;\">Investigated and resolved production bugs</span></li><li><span style=\"color: rgb(0, 0, 0); background-color: transparent;\">Provided user story point estimations based on solution complexity</span></li><li><span style=\"color: rgb(0, 0, 0); background-color: transparent;\">Mentored and guided junior developers on Salesforce technical and development best practices</span></li><li><span style=\"color: rgb(0, 0, 0);\">Supported the application lifecycle from requirements to deployment, emphasising data integrity and performance</span></li></ul><p><br></p><p><strong style=\"font-size: 18px;\">Northrop Grumman Corporation - Systems Engineer</strong></p><p><strong>August 2021 - March 2022</strong></p><p>Model based systems engineer with a focus on systems architecture, system design, integration, deployment and CONOPS.</p><ul><li>Decomposed requirements from external and internal stakeholders and stored in DOORS</li><li>Created use case diagrams and CONOPS based on requirements</li><li>Earned Modal-Based-Systems-Engineering (MBST) Certificate</li></ul><p><br></p><p><strong style=\"font-size: 18px;\">United States Navy - Cryptologic Technician Technical</strong></p><p><strong>October 2009 - January 2022</strong></p><p>Electronics Technician and Signal Analyst onboard multiple naval vessels and stations with a focus on maintaining and operating Electronic Warfare equipment.</p><ul><li>Collected, analyzed, exploited, and disseminated Electronic Intelligence (ELINT) in accordance with national and fleet tasking</li><li>Operated and maintained electronic sensors and computer systems utilizing signal generators, power supplies, oscilloscopes, spectrum analyzers, and other test equipment.</li></ul><p><br></p>"
+              },
+              "definition" : "community_builder:richTextEditor",
+              "id" : "78f9cc44-c588-4c06-8a2f-b9797bac1a86",
+              "type" : "component"
+            } ],
+            "id" : "8be33c00-b717-4243-8aa4-5d56d1d73251",
+            "name" : "col1",
+            "title" : "Column 1",
+            "type" : "region"
+          } ],
+          "definition" : "community_layout:section",
+          "id" : "99ab5efe-d7d7-4229-86da-4fb9a1d2ab90",
+          "type" : "component"
+        } ],
+        "id" : "b393e7c4-94de-44be-a186-f6d970799866",
+        "name" : "content",
+        "title" : "Content",
+        "type" : "region"
+      }, {
+        "children" : [ {
+          "attributes" : {
+            "customHeadTags" : "",
+            "description" : "",
+            "pageTitle" : "Experience",
+            "recordId" : "{!recordId}"
+          },
+          "definition" : "community_builder:seoAssistant",
+          "id" : "c5d69bcf-b2fc-4db0-aae6-08728a2cd265",
+          "type" : "component"
+        } ],
+        "id" : "4ff8ff69-6417-4cc1-b001-19ca8d680322",
+        "name" : "sfdcHiddenRegion",
+        "title" : "sfdcHiddenRegion",
+        "type" : "region"
+      } ],
+      "definition" : "community_layout:sldsFlexibleLayout",
+      "id" : "338b7843-cd21-4ed8-87cb-3099afd4ef85",
+      "type" : "component"
+    },
+    "dataProviders" : [ ],
+    "themeLayoutType" : "Inner",
+    "viewType" : "custom-experience"
+  },
+  "urlName" : "experience"
+}

@@ -1,0 +1,67 @@
+{
+  "type" : "sfdc_cms__view",
+  "title" : "Birding App",
+  "contentBody" : {
+    "component" : {
+      "children" : [ {
+        "children" : [ {
+          "attributes" : {
+            "backgroundImageConfig" : "",
+            "backgroundImageOverlay" : "rgba(0,0,0,0)",
+            "componentSpacerSize" : "",
+            "layoutDirectionDesktop" : "row",
+            "layoutDirectionMobile" : "column",
+            "layoutDirectionTablet" : "column",
+            "maxContentWidth" : "",
+            "sectionColumnGutterWidth" : "",
+            "sectionConfig" : "{\"UUID\":\"1fdb327b-72b4-4452-958b-97e69e069dd2\",\"columns\":[{\"UUID\":\"7d5f78f3-c3aa-4751-8188-a81d1283000d\",\"columnName\":\"Column 1\",\"columnKey\":\"col1\",\"columnWidth\":\"12\",\"seedComponents\":[]}]}",
+            "sectionMinHeight" : "",
+            "sectionVerticalAlign" : "flex-start"
+          },
+          "children" : [ {
+            "children" : [ {
+              "attributes" : { },
+              "definition" : "c:birdSelectionV2",
+              "id" : "40b4f767-d77e-4315-94bc-e53f98bba608",
+              "type" : "component"
+            } ],
+            "id" : "7d5f78f3-c3aa-4751-8188-a81d1283000d",
+            "name" : "col1",
+            "title" : "Column 1",
+            "type" : "region"
+          } ],
+          "definition" : "community_layout:section",
+          "id" : "1fdb327b-72b4-4452-958b-97e69e069dd2",
+          "type" : "component"
+        } ],
+        "id" : "15f92a20-f321-4b17-aaf7-71888b98b19b",
+        "name" : "content",
+        "title" : "Content",
+        "type" : "region"
+      }, {
+        "children" : [ {
+          "attributes" : {
+            "customHeadTags" : "",
+            "description" : "",
+            "pageTitle" : "Birding App",
+            "recordId" : "{!recordId}"
+          },
+          "definition" : "community_builder:seoAssistant",
+          "id" : "2dea4711-3ee6-4233-bfe5-f06692c6322c",
+          "type" : "component"
+        } ],
+        "id" : "3001e233-b899-4250-bec2-0e37970610a8",
+        "name" : "sfdcHiddenRegion",
+        "title" : "sfdcHiddenRegion",
+        "type" : "region"
+      } ],
+      "definition" : "community_layout:sldsFlexibleLayout",
+      "id" : "1863fc5e-75b8-4d89-88c4-ac5bd5d368d7",
+      "type" : "component"
+    },
+    "dataProviders" : [ ],
+    "themeLayoutType" : "Inner",
+    "viewType" : "custom-birding-app"
+  },
+  "urlName" : "birding-app"
+}

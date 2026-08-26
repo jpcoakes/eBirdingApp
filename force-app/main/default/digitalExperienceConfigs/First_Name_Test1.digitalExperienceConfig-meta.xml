@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<DigitalExperienceConfig xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label>First Name Test</label>
+    <site>
+        <urlPathPrefix>fun</urlPathPrefix>
+    </site>
+    <space>site/First_Name_Test1</space>
+</DigitalExperienceConfig>
