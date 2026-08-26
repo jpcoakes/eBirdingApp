@@ -1,0 +1,12 @@
+{
+  "type" : "sfdc_cms__trustedSites",
+  "title" : "trustedSites",
+  "contentBody" : {
+    "trustedSites" : [ {
+      "isActive" : true,
+      "source" : "https://playful-raccoon-ntkw7c-dev-ed.trailblaze.builder.salesforce-experience.com/",
+      "sourceName" : "CMS"
+    } ]
+  },
+  "urlName" : "trustedsites"
+}

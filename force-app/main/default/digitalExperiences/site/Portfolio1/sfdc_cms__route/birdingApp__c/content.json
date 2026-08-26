@@ -1,0 +1,12 @@
+{
+  "type" : "sfdc_cms__route",
+  "title" : "Birding App",
+  "contentBody" : {
+    "activeViewId" : "Birding_App",
+    "configurationTags" : [ ],
+    "pageAccess" : "UseParent",
+    "routeType" : "custom-birding-app",
+    "urlPrefix" : "birding-app"
+  },
+  "urlName" : "birding-app"
+}

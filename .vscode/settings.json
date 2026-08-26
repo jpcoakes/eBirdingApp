@@ -4,5 +4,14 @@
     "**/bower_components": true,
     "**/.sfdx": true
   },
-  "editor.formatOnSave": true
+  "editor.formatOnSave": true,
+  "xml.preferences.showSchemaDocumentationType": "none",
+  "chat.mcp.serverSampling": {
+    "eBirdingApp/.vscode/mcp.json: salesforce-docs": {
+      "allowedModels": [
+        "copilot/auto",
+        "copilotcli/claude-haiku-4.5"
+      ]
+    }
+  }
 }
